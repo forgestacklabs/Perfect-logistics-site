@@ -33,26 +33,85 @@ export const metadata: Metadata = {
     "Perfect Logistics — India's trusted petro-logistics company since 2000. Specializing in HSD/MS tank cleaning, pipeline installation, PESO calibration, O&M services & warehouse management. Serving BPCL, Shell, ONGC, TCS, Airtel & more across India.",
 
   keywords: [
+    // ── Brand / General ─────────────────────────────────────
     "petro logistics India",
-    "HSD tank cleaning",
-    "MS tank cleaning",
-    "underground tank cleaning Mangalore",
-    "pipeline installation India",
-    "PESO certification services",
-    "O&M petrol station",
-    "tank calibration services",
-    "oil and gas maintenance India",
     "logistics company Mangalore",
     "industrial services Bangalore",
     "Perfect Logistics Mangalore",
     "Senthil Chettiar logistics",
-    "warehouse management India",
-    "BPCL shell logistics partner",
-    "petrol station maintenance",
-    "HSD tank installation",
+    "PAN India petro logistics",
     "petroleum logistics Karnataka",
-    "tank cleaning company India",
+    "oil and gas maintenance India",
     "PESO approved contractor",
+
+    // ── Tank Cleaning Services ──────────────────────────────
+    "HSD tank cleaning",
+    "MS tank cleaning",
+    "underground tank cleaning Mangalore",
+    "above ground tank cleaning",
+    "oil tank cleaning services",
+    "UG and AG tank cleaning India",
+    "tank cleaning company India",
+    "HSD tank installation",
+    "PESO compliance tank cleaning",
+    "HSSE standards tank cleaning",
+
+    // ── Calibration Services ────────────────────────────────
+    "PESO certification services",
+    "tank calibration services",
+    "overhead gantry crane calibration",
+    "flow meter calibration",
+    "hydro magnetic flow meter calibration",
+    "electro magnetic flow meter calibration",
+    "PESO calibration certificate India",
+    "industry inspection services",
+
+    // ── Pipeline Installation ───────────────────────────────
+    "pipeline installation India",
+    "hydrant pipeline installation",
+    "HSD pipeline works",
+    "gas pipeline installation MS GI SS",
+    "petroleum pipeline welding services",
+
+    // ── O&M Services ─────────────────────────────────────────
+    "O&M petrol station",
+    "petrol station maintenance",
+    "gantry location maintenance",
+    "distributing unit management",
+    "dispenser unit repair and maintenance",
+    "DUO sump installation and repair",
+    "outlet electrical mechanical civil maintenance",
+
+    // ── Mechanical & Electrical ─────────────────────────────
+    "UGT sump fitting services",
+    "dispenser unit installation",
+    "canopy works and painting",
+    "petrol station electrical works",
+    "petrol station mechanical installation",
+    "site commissioning services",
+
+    // ── Warehousing & Logistics ──────────────────────────────
+    "warehouse management India",
+    "material handling services",
+    "inventory management services",
+    "supply chain coordination India",
+    "project site support logistics",
+
+    // ── RO Plant & STP ───────────────────────────────────────
+    "RO plant installation",
+    "STP tank cleaning",
+    "water treatment plant installation India",
+    "new plant installation liaising documentation",
+
+    // ── Civil Excavation ─────────────────────────────────────
+    "civil excavation services",
+    "tank farm setup",
+    "petrol station foundation works",
+    "underground installation support",
+
+    // ── Clients / Partners ───────────────────────────────────
+    "BPCL shell logistics partner",
+    "petro logistics for BPCL Shell ONGC",
   ],
 
   alternates: {
@@ -183,6 +242,9 @@ const structuredData = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "O&M Petrol Station" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Warehouse Management" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Industrial Maintenance" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mechanical & Electrical Works" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "RO Plant & STP Installation" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Civil Excavation" } },
     ],
   },
   sameAs: [
