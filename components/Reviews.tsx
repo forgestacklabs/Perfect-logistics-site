@@ -120,25 +120,6 @@ useEffect(() => {
         .star-btn:hover { transform: scale(1.2); }
         .review-card { transition: all 0.3s cubic-bezier(0.16,1,0.3,1); }
         .review-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
-
-        /* ✅ FIX: Ensure input text is always visible on mobile (iOS/Android) */
-        .form-input,
-        .form-textarea {
-          color: #111827 !important;
-          -webkit-text-fill-color: #111827 !important;
-          opacity: 1 !important;
-        }
-        .form-input::placeholder,
-        .form-textarea::placeholder {
-          color: #9ca3af !important;
-          -webkit-text-fill-color: #9ca3af !important;
-          opacity: 1 !important;
-        }
-        .form-input.error,
-        .form-textarea.error {
-          border-color: #f87171;
-          background-color: #fff1f2;
-        }
       `}</style>
 
       <section id="reviews" className="py-20 bg-gray-50">
